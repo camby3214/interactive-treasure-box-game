@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(pkill -f \"vite\")",
+      "Bash(npx vercel:*)",
+      "Read(//Users/camby.lee/.config/vercel/**)",
+      "Read(//Users/camby.lee/.vercel/**)",
+      "Read(//Users/camby.lee/**)",
+      "Bash(gh:*)",
+      "Bash(brew install:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
